@@ -1,0 +1,20 @@
+# Lakouz Scan & Lab (مركز لكوظ للأشعة والتحاليل الطبية)
+
+> A radiology center and a medical lab in one building in Zagazig, run with professors and faculty members from universities across Egypt.
+
+## Facts
+- Arabic name: مركز لكوظ للأشعة والتحاليل الطبية
+- English name: Lakouz Scan & Lab
+- Units: Lakouz Radiology Center (مركز لكوظ للأشعة); Lakouz Lab for Medical Tests, Hematology & Immunology (معمل لكوظ للتحاليل الطبية وأمراض الدم والمناعة). The lab is one floor above the radiology center, in the same building.
+- Address: 40 El Galaa St., next to the City Council, Zagazig, Sharqia / 40 شارع الجلاء، بجوار مجلس المدينة، الزقازيق، الشرقية
+- Phones: main +201128772929; radiology +201066007782; lab +201080641444
+- WhatsApp: +201080641444
+- Email: lakouz.radiology@gmail.com
+- Facebook: https://www.facebook.com/LakouzRadCenter/
+- Hours: radiology opens 08:00, lab opens 08:30. Closing times: to be confirmed.
+
+## Pages
+- [Home (Arabic)](https://lakouz.example/)
+- [Home (English)](https://lakouz.example/en/)
+- [Contact (Arabic)](https://lakouz.example/contact/)
+- [Contact (English)](https://lakouz.example/en/contact/)

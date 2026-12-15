@@ -1,0 +1,16 @@
+{
+  "name": "lakouz-scan-and-lab",
+  "private": true,
+  "description": "Static website for Lakouz Scan & Lab (مركز لكوظ للأشعة والتحاليل الطبية), Zagazig.",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "serve": "node tools/serve.mjs",
+    "og": "node tools/shots.mjs og",
+    "shots": "node tools/shots.mjs",
+    "logo": "node tools/shots.mjs logo"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

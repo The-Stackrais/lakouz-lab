@@ -1,0 +1,5 @@
+{
+  // Live Server ("Go Live") serves the built site, so root paths like /assets/... and /en/ work.
+  "liveServer.settings.root": "/site",
+  "liveServer.settings.port": 5500
+}

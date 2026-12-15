@@ -1,0 +1,20 @@
+# Lakouz Scan & Lab
+# Crawling is open so search engines can see the "noindex" tag on the coming-soon pages.
+# Only the homepage and the contact page are listed in the sitemap for now.
+User-agent: *
+Allow: /
+
+# AI search crawlers (allowed: the client wants to be found on ChatGPT and similar tools)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://lakouz.example/sitemap.xml
