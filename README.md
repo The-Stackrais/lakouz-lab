@@ -8,6 +8,7 @@ npm run serve   # preview at http://localhost:4173
 npm run shots   # screenshots into ./screenshots (needs Chrome or Edge)
 npm run og      # re-render the social share image from tools/og.html
 npm run logo    # rebuild logo.webp/png, favicon and app icon from brand/logo-source.png
+npm run resize  # make smaller WebP photos: npm run resize -- brand/photo-src/hero-1920.webp 1200 0.78 src/assets/img/photos/hero-1200.webp
 ```
 
 `./site` is the deployable folder. Upload it as is.

@@ -32,8 +32,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=Readex+Pro:wght@300;400;500;600&display=swap">
-<link rel="preload" as="image" href="../assets/img/photos/hero-960.webp" imagesrcset="../assets/img/photos/hero-960.webp 960w, ../assets/img/photos/hero-1920.webp 1920w" imagesizes="(min-width: 1080px) 520px, 100vw" fetchpriority="high">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500..700&family=Readex+Pro:wght@300..600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500..700&family=Readex+Pro:wght@300..600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500..700&family=Readex+Pro:wght@300..600&display=swap"></noscript>
+<link rel="preload" as="image" href="../assets/img/photos/hero-960.webp" imagesrcset="../assets/img/photos/hero-960.webp 960w, ../assets/img/photos/hero-1200.webp 1200w" imagesizes="(min-width: 1080px) 520px, 100vw" fetchpriority="high">
 <link rel="stylesheet" href="../assets/css/style.css">
 <script src="../assets/js/main.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MedicalOrganization","@id":"https://the-stackrais.github.io/lakouz-lab/#organization","name":"Lakouz Scan & Lab","alternateName":["مركز لكوظ للأشعة والتحاليل الطبية","Lakouz"],"description":"A radiology center and a medical lab in one building in Zagazig, run with professors and faculty members from universities across Egypt.","url":"https://the-stackrais.github.io/lakouz-lab/en/","logo":"https://the-stackrais.github.io/lakouz-lab/assets/img/logo.png","image":"https://the-stackrais.github.io/lakouz-lab/assets/img/og-image.png","email":"lakouz.radiology@gmail.com","telephone":"+201128772929","address":{"@type":"PostalAddress","streetAddress":"40 El Galaa St., next to the City Council","addressLocality":"Zagazig","addressRegion":"Sharqia","addressCountry":"EG"},"areaServed":{"@type":"City","name":"Zagazig"},"sameAs":["https://www.facebook.com/LakouzRadCenter/","https://www.instagram.com/lakouz_lab/"],"contactPoint":[{"@type":"ContactPoint","contactType":"customer service","name":"Main","telephone":"+201128772929","availableLanguage":["ar","en"]},{"@type":"ContactPoint","contactType":"customer service","name":"Radiology","telephone":"+201066007782","availableLanguage":["ar"]},{"@type":"ContactPoint","contactType":"customer service","name":"Lab","telephone":"+201080641444","availableLanguage":["ar"]}],"department":[{"@id":"https://the-stackrais.github.io/lakouz-lab/#radiology"},{"@id":"https://the-stackrais.github.io/lakouz-lab/#lab"}]},{"@type":"MedicalClinic","@id":"https://the-stackrais.github.io/lakouz-lab/#radiology","name":"Lakouz Radiology Center","medicalSpecialty":"Radiography","url":"https://the-stackrais.github.io/lakouz-lab/en/","telephone":"+201066007782","email":"lakouz.radiology@gmail.com","address":{"@type":"PostalAddress","streetAddress":"40 El Galaa St., next to the City Council","addressLocality":"Zagazig","addressRegion":"Sharqia","addressCountry":"EG"},"parentOrganization":{"@id":"https://the-stackrais.github.io/lakouz-lab/#organization"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"[To confirm with the center]","opens":"08:00","closes":"[To confirm with the center]"}]},{"@type":"DiagnosticLab","@id":"https://the-stackrais.github.io/lakouz-lab/#lab","name":"Lakouz Lab for Medical Tests, Hematology & Immunology","medicalSpecialty":["Hematologic","Pathology"],"url":"https://the-stackrais.github.io/lakouz-lab/en/","telephone":"+201080641444","email":"lakouz.radiology@gmail.com","address":{"@type":"PostalAddress","streetAddress":"40 El Galaa St., next to the City Council","addressLocality":"Zagazig","addressRegion":"Sharqia","addressCountry":"EG"},"parentOrganization":{"@id":"https://the-stackrais.github.io/lakouz-lab/#organization"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"[To confirm with the center]","opens":"08:30","closes":"[To confirm with the center]"}]},{"@type":"FAQPage","@id":"https://the-stackrais.github.io/lakouz-lab/en/#faq","mainEntity":[{"@type":"Question","name":"Where exactly are you?","acceptedAnswer":{"@type":"Answer","text":"40 El Galaa St., next to the City Council, Zagazig, Sharqia. The lab is one floor above radiology in the same building."}},{"@type":"Question","name":"Are radiology and the lab in the same place?","acceptedAnswer":{"@type":"Answer","text":"Yes. Lakouz Radiology Center and Lakouz Lab share one building, so you can do both in a single visit."}},{"@type":"Question","name":"How do I book or ask something?","acceptedAnswer":{"@type":"Answer","text":"WhatsApp us on the lab number 0108 064 1444, or call radiology on 0106 600 7782 or the main number 0112 877 2929."}}]}]}</script>
@@ -109,7 +111,7 @@
       <ul class="hero__facts"><li><span>Radiology</span><strong>from 8:00 AM</strong></li><li><span>Lab</span><strong>from 8:30 AM</strong></li><li><span>Address</span><strong>40 El Galaa St.</strong></li></ul>
     </div>
     <div class="hero__visual">
-      <div class="hero__frame"><img src="../assets/img/photos/hero-960.webp" srcset="../assets/img/photos/hero-960.webp 960w, ../assets/img/photos/hero-1920.webp 1920w" sizes="(min-width: 1080px) 520px, 100vw" alt="A modern medical laboratory" fetchpriority="high" decoding="async"></div>
+      <div class="hero__frame"><img src="../assets/img/photos/hero-960.webp" srcset="../assets/img/photos/hero-960.webp 960w, ../assets/img/photos/hero-1200.webp 1200w" sizes="(min-width: 1080px) 520px, 100vw" alt="A modern medical laboratory" fetchpriority="high" decoding="async"></div>
       <aside class="glass hero__card" aria-label="Two departments, one building">
         <p class="hero__card-label">Two departments, one building</p>
         <a class="hero__dept" href="#departments"><strong>Radiology</strong><span>X-⁠ray and CT</span></a>
@@ -224,7 +226,7 @@
   </div>
 </section>
 <section class="sec tests" id="tests" aria-labelledby="tests-h">
-  <div class="tests__bg" aria-hidden="true"><img src="../assets/img/photos/lab-640.webp" srcset="../assets/img/photos/lab-640.webp 640w, ../assets/img/photos/lab-1200.webp 1200w" sizes="100vw" alt="" loading="lazy" decoding="async"></div>
+  <div class="tests__bg" aria-hidden="true"><img src="../assets/img/photos/lab-bg-640.webp" alt="" loading="lazy" decoding="async"></div>
   <div class="container tests__wrap">
     <div class="tests__panel">
       <div class="dots" aria-hidden="true"></div>
@@ -432,7 +434,7 @@
     </div>
     <div class="arts__grid"><a class="art" href="../en/articles/">
         <span class="art__media">
-          <img src="../assets/img/photos/art-1-640.webp" srcset="../assets/img/photos/art-1-640.webp 640w, ../assets/img/photos/art-1-1200.webp 1200w" sizes="(min-width: 960px) 380px, (min-width: 640px) 50vw, 100vw" alt="An X-⁠ray image on a screen" loading="lazy" decoding="async">
+          <img src="../assets/img/photos/art-1-480.webp" srcset="../assets/img/photos/art-1-480.webp 480w, ../assets/img/photos/art-1-800.webp 800w" sizes="(min-width: 960px) 380px, (min-width: 640px) 50vw, 100vw" alt="An X-⁠ray image on a screen" loading="lazy" decoding="async">
           <span class="art__tag">Radiology</span>
         </span>
         <div class="art__body">
@@ -454,7 +456,7 @@
         </div>
       </a><a class="art" href="../en/articles/">
         <span class="art__media">
-          <img src="../assets/img/photos/art-3-640.webp" srcset="../assets/img/photos/art-3-640.webp 640w, ../assets/img/photos/art-3-1200.webp 1200w" sizes="(min-width: 960px) 380px, (min-width: 640px) 50vw, 100vw" alt="Sample tubes in the lab" loading="lazy" decoding="async">
+          <img src="../assets/img/photos/art-3-480.webp" srcset="../assets/img/photos/art-3-480.webp 480w, ../assets/img/photos/art-3-800.webp 800w" sizes="(min-width: 960px) 380px, (min-width: 640px) 50vw, 100vw" alt="Sample tubes in the lab" loading="lazy" decoding="async">
           <span class="art__tag">Before your test</span>
         </span>
         <div class="art__body">
@@ -469,7 +471,7 @@
 <section class="cta" aria-labelledby="cta-h">
   <div class="container">
     <div class="cta__box">
-      <div class="cta__bg" aria-hidden="true"><img src="../assets/img/photos/cta-960.webp" srcset="../assets/img/photos/cta-960.webp 960w, ../assets/img/photos/cta-1920.webp 1920w" sizes="(min-width: 1240px) 1176px, 100vw" alt="" loading="lazy" decoding="async"></div>
+      <div class="cta__bg" aria-hidden="true"><img src="../assets/img/photos/cta-960.webp" alt="" loading="lazy" decoding="async"></div>
       <div class="dots" aria-hidden="true"></div>
       <div class="cta__text">
         <p class="eyebrow eyebrow--light">Need to ask?</p>

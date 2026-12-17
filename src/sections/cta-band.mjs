@@ -17,7 +17,7 @@ export function ctaBand(t) {
   return `<section class="cta" aria-labelledby="cta-h">
   <div class="container">
     <div class="cta__box">
-      <div class="cta__bg" aria-hidden="true">${photo('cta', '', { sizes: '(min-width: 1240px) 1176px, 100vw' })}</div>
+      <div class="cta__bg" aria-hidden="true">${photo('cta', '')}</div>
       <div class="dots" aria-hidden="true"></div>
       <div class="cta__text">
         <p class="eyebrow eyebrow--light">${c.eyebrow}</p>

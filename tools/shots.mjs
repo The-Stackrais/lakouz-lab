@@ -158,11 +158,33 @@ async function makeLogo({ send }) {
   console.log('logo size', r.size.join('x'));
 }
 
+// Resize/re-encode photos as WebP in headless Chrome (no image libraries needed).
+// node tools/shots.mjs resize <src> <width> <quality 0..1> <out> [<src> <width> <quality> <out> ...]  (paths relative to the project)
+async function resizeImages({ send }, args) {
+  const fn = async (src, w, q) => {
+    const img = new Image(); img.src = src; await img.decode();
+    const h = Math.round(img.naturalHeight * w / img.naturalWidth);
+    const c = document.createElement('canvas'); c.width = w; c.height = h;
+    const g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(img, 0, 0, w, h);
+    return c.toDataURL('image/webp', q);
+  };
+  for (let i = 0; i + 3 < args.length; i += 4) {
+    const [src, w, q, out] = args.slice(i, i + 4);
+    const data = 'data:image/webp;base64,' + readFileSync(resolve(root, src)).toString('base64');
+    const { result } = await send('Runtime.evaluate', { expression: `(${fn})(${JSON.stringify(data)}, ${Number(w)}, ${Number(q)})`, awaitPromise: true, returnByValue: true });
+    const buf = Buffer.from(result.value.split(',')[1], 'base64');
+    writeFileSync(resolve(root, out), buf);
+    console.log(`${out}  ${w}px  q${q}  ${Math.round(buf.length / 1024)} KB`);
+  }
+}
+
 const mode = process.argv[2] || 'review';
 const cdp = await launch();
 try {
   if (mode === 'logo') {
     await makeLogo(cdp);
+  } else if (mode === 'resize') {
+    await resizeImages(cdp, process.argv.slice(3));
   } else if (mode === 'og') {
     const og = pathToFileURL(join(root, 'tools', 'og.html')).href;
     await shoot(cdp, og, 1200, join(root, 'src/assets/img/og-image.png'), { height: 630, fullPage: false });

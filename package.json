@@ -9,7 +9,8 @@
     "serve": "node tools/serve.mjs",
     "og": "node tools/shots.mjs og",
     "shots": "node tools/shots.mjs",
-    "logo": "node tools/shots.mjs logo"
+    "logo": "node tools/shots.mjs logo",
+    "resize": "node tools/shots.mjs resize"
   },
   "engines": {
     "node": ">=22"

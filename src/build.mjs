@@ -1,5 +1,5 @@
 // Zero-dependency static build: node src/build.mjs  ->  ./site
-import { rmSync, mkdirSync, writeFileSync, cpSync, existsSync } from 'node:fs';
+import { rmSync, mkdirSync, writeFileSync, readFileSync, cpSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -155,6 +155,17 @@ function relativize(html, pagePath) {
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
 cpSync(join(root, 'src', 'assets'), join(OUT, 'assets'), { recursive: true });
+// Light CSS minify for the deployed copy (src stays readable): drop comments, line breaks and spaces around braces.
+{
+  const css = join(OUT, 'assets', 'css', 'style.css');
+  writeFileSync(css, readFileSync(css, 'utf8')
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/\s*\n\s*/g, ' ')
+    .replace(/\s*([{};])\s*/g, '$1')
+    .replace(/;}/g, '}')
+    .replace(/ {2,}/g, ' ')
+    .trim());
+}
 
 let count = 0;
 for (const lang of ['ar', 'en']) {

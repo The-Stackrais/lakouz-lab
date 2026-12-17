@@ -21,7 +21,7 @@ export function popularTests(t) {
     )
     .join('');
   return `<section class="sec tests" id="tests" aria-labelledby="tests-h">
-  <div class="tests__bg" aria-hidden="true">${photo('lab', '', { sizes: '100vw' })}</div>
+  <div class="tests__bg" aria-hidden="true">${photo('lab-bg', '')}</div>
   <div class="container tests__wrap">
     <div class="tests__panel">
       <div class="dots" aria-hidden="true"></div>
