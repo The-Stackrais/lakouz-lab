@@ -14,7 +14,7 @@
 - Hours: radiology opens 08:00, lab opens 08:30. Closing times: to be confirmed.
 
 ## Pages
-- [Home (Arabic)](https://lakouz.example/)
-- [Home (English)](https://lakouz.example/en/)
-- [Contact (Arabic)](https://lakouz.example/contact/)
-- [Contact (English)](https://lakouz.example/en/contact/)
+- [Home (Arabic)](https://the-stackrais.github.io/lakouz-lab/)
+- [Home (English)](https://the-stackrais.github.io/lakouz-lab/en/)
+- [Contact (Arabic)](https://the-stackrais.github.io/lakouz-lab/contact/)
+- [Contact (English)](https://the-stackrais.github.io/lakouz-lab/en/contact/)

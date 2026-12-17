@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node src/build.mjs",
+    "build:preview": "node src/build.mjs --preview",
     "serve": "node tools/serve.mjs",
     "og": "node tools/shots.mjs og",
     "shots": "node tools/shots.mjs",

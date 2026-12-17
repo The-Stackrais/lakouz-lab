@@ -5,10 +5,10 @@
 /* Latin fonts, self-hosted (OFL). Inter for text, Sora for headings.
    The "…L" faces skip the space character, so English words inside Arabic text use them while
    Arabic word spacing comes from the Arabic font. English pages use the full "…F" faces. */
-@font-face { font-family: 'InterL'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(/assets/fonts/inter-latin.woff2) format('woff2'); unicode-range: U+0021-007E, U+00A1-00FF, U+0131, U+0152-0153, U+2013-2014, U+2018-201E, U+2022, U+2026, U+20AC, U+2122, U+2212; }
-@font-face { font-family: 'SoraL'; font-style: normal; font-weight: 500 800; font-display: swap; src: url(/assets/fonts/sora-latin.woff2) format('woff2'); unicode-range: U+0021-007E, U+00A1-00FF, U+0131, U+0152-0153, U+2013-2014, U+2018-201E, U+2022, U+2026, U+20AC, U+2122, U+2212; }
-@font-face { font-family: 'InterF'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(/assets/fonts/inter-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2013-2014, U+2018-201E, U+2022, U+2026, U+20AC, U+2122, U+2212; }
-@font-face { font-family: 'SoraF'; font-style: normal; font-weight: 500 800; font-display: swap; src: url(/assets/fonts/sora-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2013-2014, U+2018-201E, U+2022, U+2026, U+20AC, U+2122, U+2212; }
+@font-face { font-family: 'InterL'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(../fonts/inter-latin.woff2) format('woff2'); unicode-range: U+0021-007E, U+00A1-00FF, U+0131, U+0152-0153, U+2013-2014, U+2018-201E, U+2022, U+2026, U+20AC, U+2122, U+2212; }
+@font-face { font-family: 'SoraL'; font-style: normal; font-weight: 500 800; font-display: swap; src: url(../fonts/sora-latin.woff2) format('woff2'); unicode-range: U+0021-007E, U+00A1-00FF, U+0131, U+0152-0153, U+2013-2014, U+2018-201E, U+2022, U+2026, U+20AC, U+2122, U+2212; }
+@font-face { font-family: 'InterF'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(../fonts/inter-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2013-2014, U+2018-201E, U+2022, U+2026, U+20AC, U+2122, U+2212; }
+@font-face { font-family: 'SoraF'; font-style: normal; font-weight: 500 800; font-display: swap; src: url(../fonts/sora-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2013-2014, U+2018-201E, U+2022, U+2026, U+20AC, U+2122, U+2212; }
 
 :root {
   --navy: #232A6B;
@@ -315,7 +315,7 @@ html.oc-lock { overflow: hidden; }
 .hero__inner { display: grid; gap: 40px; }
 .hero__eyebrow { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; padding: 6px 14px 6px 6px; border: 1px solid rgba(255, 255, 255, .16); border-radius: 999px; background: rgba(255, 255, 255, .07); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: #fff; font-size: .875rem; font-weight: 500; }
 [dir="rtl"] .hero__eyebrow { padding: 6px 6px 6px 14px; }
-.hero__eyebrow::before { content: ''; width: 26px; height: 26px; border-radius: 50%; background: url(/assets/img/logo.webp) center / 20px auto no-repeat, #fff; }
+.hero__eyebrow::before { content: ''; width: 26px; height: 26px; border-radius: 50%; background: url(../img/logo.webp) center / 20px auto no-repeat, #fff; }
 .hero__title { color: #fff; font-size: clamp(2rem, 1.25rem + 2.8vw, 3.5rem); font-weight: 700; line-height: 1.4; text-wrap: balance; }
 html[lang="en"] .hero__title { line-height: 1.1; letter-spacing: -.035em; }
 .hero .hl { background: linear-gradient(120deg, #7FD0F5 0%, #B9E8FB 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
@@ -486,7 +486,7 @@ html[dir="rtl"] .tests__bg::after { background: radial-gradient(60% 70% at 15% 1
 
 /* ---------- before your test ---------- */
 .prep__box { position: relative; isolation: isolate; overflow: hidden; padding: 36px 20px; border-radius: var(--r-xl); background: var(--navy-2); color: #fff; }
-.prep__box::before { content: ''; position: absolute; z-index: -1; inset: 0; background: linear-gradient(120deg, rgba(18, 24, 72, .96) 0%, rgba(26, 34, 96, .9) 55%, rgba(27, 60, 120, .82) 100%), url(/assets/img/photos/xray-1200.webp) center / cover no-repeat; }
+.prep__box::before { content: ''; position: absolute; z-index: -1; inset: 0; background: linear-gradient(120deg, rgba(18, 24, 72, .96) 0%, rgba(26, 34, 96, .9) 55%, rgba(27, 60, 120, .82) 100%), url(../img/photos/xray-1200.webp) center / cover no-repeat; }
 .prep__box::after { content: ''; position: absolute; z-index: -1; inset: 0; background: radial-gradient(rgba(255, 255, 255, .12) 1px, transparent 1.6px) 0 0 / 22px 22px; -webkit-mask-image: radial-gradient(60% 80% at 0% 100%, #000, transparent 70%); mask-image: radial-gradient(60% 80% at 0% 100%, #000, transparent 70%); }
 .prep__box .sec__head { margin-bottom: 28px; }
 .prep .sec__title { color: #fff; }

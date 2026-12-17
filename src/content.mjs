@@ -108,9 +108,9 @@ export const content = {
           'لو دكتورك طالب منك أشعة وتحاليل، مش محتاج تلف على أكتر من مكان. الاتنين عندنا في نفس المبنى جنب مجلس المدينة، فتخلص كل حاجة في زيارة واحدة.',
         radiology: {
           title: 'مركز لكوظ للأشعة',
-          text: 'أشعة تساعد دكتورك يوصل للتشخيص الصح، من الأشعة العادية (X-ray) للأشعة المقطعية (CT)، وبيقراها أساتذة متخصصين.',
+          text: 'أشعة تساعد دكتورك يوصل للتشخيص الصح، من الأشعة العادية (X-⁠ray) للأشعة المقطعية (CT)، وبيقراها أساتذة متخصصين.',
           chips: [
-            { t: 'الأشعة العادية X-ray' },
+            { t: 'الأشعة العادية X-⁠ray' },
             { t: 'الأشعة المقطعية CT' },
             { t: 'السونار', tbc: true },
             { t: 'الرنين المغناطيسي', tbc: true },
@@ -189,7 +189,7 @@ export const content = {
           { q: 'مواعيدكم إيه؟', a: 'الأشعة بتفتح من 8:00 الصبح، والمعمل من 8:30 الصبح. ميعاد القفل وأيام الشغل {tbc:يتأكد من المركز}' },
           { q: 'أحجز أو أسأل إزاي؟', a: 'ابعتلنا على واتساب على رقم المعمل 0108 064 1444، أو اتصل بالأشعة على 0106 600 7782 أو بالرقم الرئيسي 0112 877 2929.', schema: true },
           { q: 'لازم أصوم قبل التحليل؟', a: 'فيه تحاليل زي السكر الصايم والدهون محتاجة صيام، وفيه تحاليل لأ. ابعتلنا اسم التحليل على واتساب ونقولك تعمل إيه. {tbc:عدد ساعات الصيام يتأكد من المعمل}' },
-          { q: 'عندكم أنواع أشعة إيه؟', a: 'الأشعة العادية (X-ray) والأشعة المقطعية (CT). أي أنواع تانية {tbc:يتأكد من المركز}' },
+          { q: 'عندكم أنواع أشعة إيه؟', a: 'الأشعة العادية (X-⁠ray) والأشعة المقطعية (CT). أي أنواع تانية {tbc:يتأكد من المركز}' },
         ],
       },
       packages: {
@@ -335,7 +335,7 @@ export const content = {
     headerNav: ['home', 'radiology', 'lab', 'packages', 'preparation', 'about', 'contact'],
     navMenu: [
       { key: 'home' },
-      { label: 'Services', items: [['radiology', 'X-ray and CT scans', 'xray'], ['lab', 'Tests, hematology and immunology', 'microscope'], ['packages', 'Health packages', 'box']] },
+      { label: 'Services', items: [['radiology', 'X-⁠ray and CT scans', 'xray'], ['lab', 'Tests, hematology and immunology', 'microscope'], ['packages', 'Health packages', 'box']] },
       { label: 'Patients', items: [['preparation', 'Fasting and what to bring', 'clock'], ['faq', 'Questions we hear a lot', 'help'], ['articles', 'Your tests, explained simply', 'book']] },
       { label: 'About', items: [['about', 'Who we are and how we work', 'building'], ['team', 'Professors and doctors', 'users']] },
       { key: 'contact' },
@@ -353,7 +353,7 @@ export const content = {
         book: 'Book on WhatsApp',
         call: 'Call us',
         radTile: 'Radiology',
-        radTileSub: 'X-ray and CT',
+        radTileSub: 'X-⁠ray and CT',
         labTile: 'Lab tests',
         labTileSub: 'Tests, hematology and immunology',
         floorCardText: 'The lab is one floor above radiology, same building',
@@ -364,7 +364,7 @@ export const content = {
       quick: {
         label: 'Quick access',
         items: [
-          { icon: 'xray', title: 'Radiology', text: 'X-ray and CT', href: '#departments' },
+          { icon: 'xray', title: 'Radiology', text: 'X-⁠ray and CT', href: '#departments' },
           { icon: 'microscope', title: 'Lab tests', text: 'Hematology and immunology', href: '#tests' },
           { icon: 'file', title: 'Before your test', text: 'How to get ready', href: '#prep' },
           { icon: 'pin', title: 'Location and hours', text: 'Next to the City Council', href: '#location' },
@@ -391,9 +391,9 @@ export const content = {
           'If your doctor asked for scans and lab tests, you do not need to go to two places. Both are here in the same building next to the City Council, so you can get it all done in one visit.',
         radiology: {
           title: 'Lakouz Radiology Center',
-          text: 'Imaging that helps your doctor get to the right diagnosis, from plain X-ray to CT, read by specialist professors.',
+          text: 'Imaging that helps your doctor get to the right diagnosis, from plain X-⁠ray to CT, read by specialist professors.',
           chips: [
-            { t: 'X-ray' },
+            { t: 'X-⁠ray' },
             { t: 'CT scan' },
             { t: 'Ultrasound', tbc: true },
             { t: 'MRI', tbc: true },
@@ -472,7 +472,7 @@ export const content = {
           { q: 'What are your hours?', a: 'Radiology opens at 8:00 AM and the lab at 8:30 AM. Closing time and working days are {tbc:To confirm with the center}' },
           { q: 'How do I book or ask something?', a: 'WhatsApp us on the lab number 0108 064 1444, or call radiology on 0106 600 7782 or the main number 0112 877 2929.', schema: true },
           { q: 'Do I need to fast before my test?', a: 'Some tests like fasting sugar and lipids need fasting and others do not. Send us the test name on WhatsApp and we will tell you what to do. {tbc:Fasting hours to confirm with the lab}' },
-          { q: 'Which scans do you offer?', a: 'Plain X-ray and CT. Anything else is {tbc:To confirm with the center}' },
+          { q: 'Which scans do you offer?', a: 'Plain X-⁠ray and CT. Anything else is {tbc:To confirm with the center}' },
         ],
       },
       packages: {
@@ -494,7 +494,7 @@ export const content = {
         link: 'All articles',
         more: 'Read the article',
         items: [
-          { tag: 'Radiology', img: 'An X-ray image on a screen', title: 'Going for a CT scan? What to know before you come', text: 'Some CT scans need a contrast dye or a short fast and some do not. We explain the difference simply, and when to ask us first.' },
+          { tag: 'Radiology', img: 'An X-⁠ray image on a screen', title: 'Going for a CT scan? What to know before you come', text: 'Some CT scans need a contrast dye or a short fast and some do not. We explain the difference simply, and when to ask us first.' },
           { tag: 'Lab tests', img: 'Cells under a microscope', title: 'What does a complete blood count tell you?', text: 'It is one of the tests doctors ask for most. We walk you through the main numbers without the jargon.' },
           { tag: 'Before your test', img: 'Sample tubes in the lab', title: 'Fasting before a blood test, when it matters', text: 'Not every test needs fasting. We cover the ones that usually do and how to get ready without feeling awful.' },
         ],

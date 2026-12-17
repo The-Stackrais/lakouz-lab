@@ -26,3 +26,17 @@ The pages use root paths (`/assets/...`, `/en/`), so they must be served with `.
 Every section is a self-contained function that returns HTML. For WordPress, each one maps to a `template-parts/*.php` file, and `config.mjs` / `content.mjs` map to theme options or ACF fields.
 
 Open items for the client are listed in [PLACEHOLDERS.md](PLACEHOLDERS.md).
+
+## Sharing a preview link with the client
+
+1. `npm run build:preview -- --url=https://YOUR-PREVIEW-ADDRESS`
+   This marks every page `noindex` and makes `robots.txt` block all crawlers, so the preview never shows up on Google.
+2. Upload the `site` folder to a static host, for example Netlify Drop (https://app.netlify.com/drop, drag the folder in) or Cloudflare Pages.
+3. All links in the built pages are relative, so `site` works from a domain root, from a subfolder, or from GitHub Pages (`the-stackrais.github.io/lakouz-lab/`).
+4. Before the real launch, run the normal `npm run build` with the real domain in `SITE_URL` (or `--url=`).
+
+### GitHub Pages
+
+1. `npm run build:preview -- --url=https://the-stackrais.github.io/lakouz-lab`
+2. Commit and push `site/` to `main`. The workflow in `.github/workflows/pages.yml` publishes the folder as it is, with no build step.
+3. One time only, in the repo on GitHub: Settings, Pages, Source, choose **GitHub Actions**.

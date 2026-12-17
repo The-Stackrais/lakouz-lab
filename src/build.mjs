@@ -3,7 +3,7 @@ import { rmSync, mkdirSync, writeFileSync, cpSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { pages, indexable, SITE_URL, phones, email, facebook, hours } from './config.mjs';
+import { pages, indexable, SITE_URL, PREVIEW, phones, email, facebook, hours } from './config.mjs';
 import { content } from './content.mjs';
 import { url, absUrl } from './lib.mjs';
 import { head } from './partials/head.mjs';
@@ -88,6 +88,7 @@ ${entries.join('\n')}
 }
 
 function robots() {
+  if (PREVIEW) return `# Client preview. Not for search engines.\nUser-agent: *\nDisallow: /\n`;
   return `# Lakouz Scan & Lab
 # Crawling is open so search engines can see the "noindex" tag on the coming-soon pages.
 # Only the homepage and the contact page are listed in the sitemap for now.
@@ -138,6 +139,18 @@ function llms() {
 `;
 }
 
+// Turn root paths ("/assets/...", "/en/") into paths relative to the page, so the
+// built site works from any folder: a domain root, GitHub Pages (user.github.io/repo/)
+// or a subfolder on the client's hosting. Absolute https:// links (canonical, OG) stay as they are.
+function relativize(html, pagePath) {
+  const depth = pagePath.split('/').filter(Boolean).length;
+  const base = depth ? '../'.repeat(depth) : './';
+  const fix = (u) => (u.startsWith('/') && !u.startsWith('//') ? base + u.slice(1) : u);
+  return html
+    .replace(/(\s(?:href|src|action|poster)=")([^"]*)"/g, (_, a, u) => `${a}${fix(u)}"`)
+    .replace(/(\s(?:srcset|imagesrcset)=")([^"]*)"/g, (_, a, list) => `${a}${list.split(',').map((s) => s.trim()).map(fix).join(', ')}"`);
+}
+
 // ---- build ----
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
@@ -149,7 +162,7 @@ for (const lang of ['ar', 'en']) {
     const path = url(lang, key);
     const dir = join(OUT, path);
     mkdirSync(dir, { recursive: true });
-    writeFileSync(join(dir, 'index.html'), renderPage(lang, key));
+    writeFileSync(join(dir, 'index.html'), relativize(renderPage(lang, key), path));
     count++;
   }
 }
@@ -160,4 +173,4 @@ writeFileSync(join(OUT, 'llms.txt'), llms());
 if (!existsSync(join(OUT, 'assets', 'img', 'og-image.png'))) {
   console.warn('! og-image.png missing: run `npm run og` to generate it.');
 }
-console.log(`Built ${count} pages into ./site (SITE_URL = ${SITE_URL})`);
+console.log(`Built ${count} pages into ./site (SITE_URL = ${SITE_URL}${PREVIEW ? ', PREVIEW: noindex everywhere' : ''})`);

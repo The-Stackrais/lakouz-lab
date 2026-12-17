@@ -1,5 +1,6 @@
 import { url, absUrl, esc } from '../lib.mjs';
 import { schema } from './schema.mjs';
+import { PREVIEW } from '../config.mjs';
 
 // Latin text (also inside Arabic pages) uses self-hosted Plus Jakarta Sans (see style.css); Arabic uses Alexandria (headings) and Readex Pro (body).
 const FONTS =
@@ -14,7 +15,7 @@ export function head({ t, key, title, description, indexable, withSchema, faq = 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<meta name="robots" content="${indexable ? 'index, follow, max-image-preview:large' : 'noindex, follow'}">
+<meta name="robots" content="${indexable && !PREVIEW ? 'index, follow, max-image-preview:large' : 'noindex, follow'}">
 <link rel="canonical" href="${self}">
 <link rel="alternate" hreflang="ar" href="${ar}">
 <link rel="alternate" hreflang="en" href="${en}">

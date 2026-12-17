@@ -1,7 +1,11 @@
 // Single source of truth for the client's facts.
 // Anything marked TODO/placeholder is listed in PLACEHOLDERS.md.
 
-export const SITE_URL = 'https://lakouz.example'; // TODO: replace with the real domain before launch (used in canonical, OG, sitemap)
+// Build flags: `--url=https://...` sets the site address, `--preview` makes a private client preview
+// (every page noindex, robots.txt blocks all crawlers). Example: npm run build:preview -- --url=https://lakouz-preview.netlify.app
+const arg = (name) => process.argv.find((a) => a.startsWith(`--${name}=`))?.split('=')[1];
+export const PREVIEW = process.argv.includes('--preview');
+export const SITE_URL = arg('url') || 'https://lakouz.example'; // TODO: replace with the real domain before launch (used in canonical, OG, sitemap)
 
 export const features = {
   // Upsell card "Online results, coming soon". Off until the client buys it.
